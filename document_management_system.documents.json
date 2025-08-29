@@ -1,0 +1,166 @@
+[{
+  "_id": {
+    "$oid": "68af56b82317dd2fc93cd141"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68af54b0ccc9b00634e15d53"
+  },
+  "title": "My First  Mongodb Document",
+  "content": "final Msdai project",
+  "author": "Teresiah Thuku",
+  "age": 36
+},
+{
+  "_id": {
+    "$oid": "68b0a40a8446e27aad7969fe"
+  },
+  "title": "My First Document",
+  "content": "Once upon a time...",
+  "author": "stephanie mata",
+  "age": 26
+},
+{
+  "_id": {
+    "$oid": "68b0a42c1384caffb285221b"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0a4991384caffb2852221"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0a4df1384caffb2852223"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0a56e1384caffb2852225"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": "2025-08-21"
+},
+{
+  "_id": {
+    "$oid": "68b0a5921384caffb2852227"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": "2025-08-21"
+},
+{
+  "_id": {
+    "$oid": "68b0a5d21384caffb2852229"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": "2025-08-21"
+},
+{
+  "_id": {
+    "$oid": "68b0a5f71384caffb285222b"
+  },
+  "title": "My First Document",
+  "content": "my final msda project",
+  "author": "Triza",
+  "age": 36,
+  "date": "2025-08-21"
+},
+{
+  "_id": {
+    "$oid": "68b0a8a11384caffb285222d"
+  },
+  "title": "My First Document",
+  "content": "My final MSDA project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0a8ed1384caffb285222f"
+  },
+  "title": "My First Document",
+  "content": "My final MSDA project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0a97f1384caffb2852231"
+  },
+  "title": "My First Document",
+  "content": "My final MSDA project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0ac221384caffb2852233"
+  },
+  "title": "My First Document",
+  "content": "My final MSDA project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68b0ac541384caffb2852235"
+  },
+  "title": "My First Document",
+  "content": "My final MSDA project",
+  "author": "Triza",
+  "age": 36,
+  "date": {
+    "$date": "2025-08-21T00:00:00.000Z"
+  }
+}]
